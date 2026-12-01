@@ -1,0 +1,56 @@
+# Plated Desserts - CORE (specific terms, low noise)
+# Accents are ignored: "creme anglaise" matches "crème anglaise".
+plated dessert
+plated desserts
+dessert plating
+plate presentation
+plate composition
+dessert presentation
+dessert menu
+a la minute
+dessert sauce
+dessert sauces
+creme anglaise
+anglaise
+sabayon
+zabaglione
+coulis
+quenelle*
+tuile*
+mirror glaze
+glacage
+entremet*
+mignardise*
+petit four
+petits fours
+petit fours
+semifreddo
+granita
+sorbet*
+gelato
+frozen dessert
+frozen desserts
+souffle*
+creme brulee
+pot de creme
+pots de creme
+panna cotta
+bavarian cream
+bavarois
+dacquoise
+pavlova
+nougatine
+croquant
+pulled sugar
+spun sugar
+sugar work
+sugarwork
+isomalt
+tempered chocolate
+chocolate garnish
+chocolate decoration
+chocolate decorations
+flambe*
+bananas foster
+cherries jubilee
+crepes suzette

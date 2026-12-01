@@ -1,0 +1,65 @@
+# Food Safety & Sanitation - CORE (specific terms, low noise)
+# One term or phrase per line. A trailing * matches word variants (single words only).
+HACCP
+critical control point
+critical control points
+ServSafe
+food code
+food handler
+food handlers
+foodborne
+food borne
+foodborne illness
+danger zone
+time and temperature control
+time temperature control
+TCS
+potentially hazardous food
+potentially hazardous foods
+temperature abuse
+time temperature abuse
+minimum internal temperature
+hot holding
+cold holding
+two stage cooling
+2 stage cooling
+cooling log
+temperature log
+cross contamination
+cross contact
+major food allergens
+big eight
+big nine
+sanit*
+three compartment sink
+3 compartment sink
+quaternary ammonium
+chlorine solution
+handwashing
+hand washing
+bare hand contact
+active managerial control
+person in charge
+date marking
+FIFO
+first in first out
+fat tom
+pathogen*
+norovirus
+salmonella
+e coli
+listeria
+shigella
+hepatitis a
+botulism
+clostridium
+bacillus cereus
+staphylococcus
+biological hazard
+chemical hazard
+physical hazard
+integrated pest management
+pest control
+health inspection
+health inspector
+safety data sheet

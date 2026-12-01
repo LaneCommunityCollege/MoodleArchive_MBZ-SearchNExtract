@@ -1,0 +1,8 @@
+# Runtime: everything else is the Python standard library (Python 3.9+, SQLite with FTS5).
+pymupdf>=1.23        # PDF text extraction (recommended). Fallback: pypdf
+# pypdf>=4.0         # use instead of pymupdf if pymupdf will not install
+
+# Test suite only (tests/run_tests.sh builds synthetic backups with these):
+# python-docx
+# python-pptx
+# reportlab

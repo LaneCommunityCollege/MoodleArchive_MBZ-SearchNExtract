@@ -1,0 +1,6 @@
+.DS_Store
+.venv/
+*.sqlite
+*.mbz
+results/
+ca_courses/

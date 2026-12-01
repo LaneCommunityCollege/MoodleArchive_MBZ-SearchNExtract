@@ -1,0 +1,29 @@
+# Food Safety & Sanitation - BROAD (adds recall; expect matches from many cooking courses)
+# Use after the core list. Rank order (bm25) puts the densest matches first.
+food safety
+allergen*
+contaminat*
+bacteria*
+microorganism*
+toxin*
+parasite*
+virus*
+thermometer*
+calibrat*
+ice point
+probe thermometer
+cooling
+reheat*
+ready to eat
+personal hygiene
+hygiene
+glove*
+hairnet*
+shelf life
+receiving
+dry storage
+walk in
+storage temperature
+spoilage
+cleaning schedule
+dishwash*

@@ -1,0 +1,26 @@
+# Plated Desserts - BROAD (overlaps heavily with general baking & pastry courses)
+# Deliberately excludes tart* (it also matches tartare / tartar sauce).
+ganache
+mousse*
+meringue*
+caramel*
+garnish*
+pastry cream
+pate a choux
+eclair*
+profiterole*
+cream puff
+cream puffs
+crepe*
+ice cream
+parfait*
+genoise
+sponge cake
+compote
+fruit sauce
+custard*
+focal point
+negative space
+squeeze bottle
+stencil*
+plating
